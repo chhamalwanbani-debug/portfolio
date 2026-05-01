@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bani Chhamalwan | AI/ML Developer</title>
+    <meta name="description" content="Portfolio of Bani Chhamalwan, AI/ML Developer and Computer Science Student at Graphic Era Hill University.">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Animation -->
+    <canvas id="neural-canvas"></canvas>
+    <div class="bg-mesh"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Bani<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle dark mode" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="availability-badge">
+                    <span class="pulse-dot"></span> Available for Internships
+                </div>
+                <h1 class="name">Bani Chhamalwan</h1>
+                <h2 class="title">AI/ML Developer & <br>Computer Science Student</h2>
+                <p class="tagline">"<span id="typed-text">Building intelligent systems that solve real-world problems.</span><span class="typing-cursor"></span>"</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    <a href="resume.pdf" class="btn btn-secondary" download><i class="fas fa-file-pdf mr-2"></i> Resume</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about section-bg-alt" id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>I am a highly motivated AI/ML Developer and Computer Science student with a strong foundation in machine learning, data analysis, and predictive modeling. I have hands-on experience working with diverse datasets, where I actively preprocess data, engineer features, and train predictive models to solve complex real-world problems. My expertise includes supervised and unsupervised learning, deep learning architectures, and statistical data analysis. I have worked extensively with tools and libraries such as Python, Scikit-Learn, Pandas, and NumPy to identify data patterns, analyze distributions, and deploy robust AI solutions efficiently.</p>
+                    <p>Through real-world machine learning projects, I have developed predictive systems, optimized model performance, and conducted in-depth exploratory data analysis. I am experienced in evaluating models using standard metrics, preparing structured documentation, and recommending algorithmic improvements to strengthen model accuracy and prevent overfitting. I possess strong knowledge of software engineering fundamentals, including web integration, version control, and system-level architecture. My programming background in Python, JavaScript, and C++ supports automation, web development, and workflow optimization.</p>
+                    <p>I am highly detail-oriented, analytical, and passionate about artificial intelligence. I continuously strive to improve my skills by participating in hackathons, hands-on labs, and advanced coursework in modern AI frameworks. My goal is to contribute to a forward-thinking organization by building intelligent systems, optimizing processes, and helping create innovative, scalable AI-driven applications.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Education</h3>
+                    <p class="degree">B.Tech in Computer Science <br><span>(AI & ML Specialization)</span></p>
+                    <p class="university">Graphic Era Hill University</p>
+                    <p class="graduation">Expected Graduation: <strong>2027</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI/ML Focus Section -->
+    <section class="ai-focus" id="ai-focus">
+        <div class="container">
+            <h2 class="section-title">Technical Expertise Focus</h2>
+            <div class="ai-grid">
+                <div class="ai-card">
+                    <i class="fab fa-python ai-icon"></i>
+                    <h3>Python for ML</h3>
+                    <p>Advanced proficiency in Python, leveraging its ecosystem for building and evaluating machine learning models effectively.</p>
+                </div>
+                <div class="ai-card">
+                    <i class="fas fa-database ai-icon"></i>
+                    <h3>Data Preprocessing</h3>
+                    <p>Expertise in cleaning, transforming, and preparing raw data for robust model training and accurate predictions.</p>
+                </div>
+                <div class="ai-card">
+                    <i class="fas fa-brain ai-icon"></i>
+                    <h3>Model Building</h3>
+                    <p>Strong foundation in building, tuning, and deploying predictive models to solve classification and regression problems.</p>
+                </div>
+                <div class="ai-card">
+                    <i class="fas fa-cubes ai-icon"></i>
+                    <h3>Core Libraries</h3>
+                    <p>Deep experience working with industry-standard libraries including Pandas, NumPy, and Scikit-learn.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video & Essay Section -->
+    <section class="video-essay section-bg-alt" id="media">
+        <div class="container">
+            <h2 class="section-title">Video & Essay</h2>
+            <div class="dual-grid">
+                <!-- Video -->
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Interview Video</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 2rem;">Watch my personal interview where I discuss my passion for AI, background, and future goals in the tech industry.</p>
+                    <a href="https://drive.google.com/file/d/1oVsw7yJUB-4gC5wZfFChD7vufj2kVY5y/view?usp=sharing" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                        <i class="fas fa-play-circle mr-2"></i> Watch Video
+                    </a>
+                </div>
+                <!-- Essay -->
+                <div class="service-card reveal reveal-delay-2">
+                    <div class="service-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Personal Essay</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 2rem;">Read my detailed essay outlining my journey into Machine Learning, my philosophy on building intelligent systems, and my academic aspirations.</p>
+                    <a href="https://drive.google.com/file/d/1ZPyNnL0334G7A8PMQ-YN2Y259jXh90zR/view?usp=sharing" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+                        <i class="fas fa-book-open mr-2"></i> Read Essay
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section-bg-alt" id="skills">
+        <div class="container">
+            <h2 class="section-title">Skills Overview</h2>
+            <div class="skills-wrapper">
+                <div class="skills-category">
+                    <h3>Technical Skills</h3>
+                    <div class="skills-list">
+                        <span class="skill-pill">Python</span>
+                        <span class="skill-pill">TensorFlow</span>
+                        <span class="skill-pill">PyTorch</span>
+                        <span class="skill-pill">Keras</span>
+                        <span class="skill-pill">Scikit-learn</span>
+                        <span class="skill-pill">Pandas</span>
+                        <span class="skill-pill">NumPy</span>
+                        <span class="skill-pill">Matplotlib / Seaborn</span>
+                        <span class="skill-pill">HTML5</span>
+                        <span class="skill-pill">CSS3</span>
+                        <span class="skill-pill">JavaScript</span>
+                        <span class="skill-pill">React.js</span>
+                        <span class="skill-pill">TypeScript</span>
+                        <span class="skill-pill">Tailwind CSS</span>
+                        <span class="skill-pill">Vite</span>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <h3>Soft Skills</h3>
+                    <div class="skills-list">
+                        <span class="skill-pill alt">Problem-solving</span>
+                        <span class="skill-pill alt">Analytical Thinking</span>
+                        <span class="skill-pill alt">Communication</span>
+                        <span class="skill-pill alt">Teamwork</span>
+                        <span class="skill-pill alt">Continuous Learning</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="filter-bar reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="ai">AI/ML</button>
+                <button class="filter-btn" data-filter="systems">Systems</button>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card reveal" data-category="web">
+                    <div class="project-header"></div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <div class="status-badge status-completed">Completed</div>
+                            <a href="#" class="github-link" aria-label="GitHub Repository"><i class="fab fa-github"></i></a>
+                        </div>
+                        <h3>Smart Tourist Management System</h3>
+                        <p>A responsive frontend travel booking system with clean UI, allowing destination selection, date management, and traveler input. Focus on UI/UX and responsiveness.</p>
+                        <div class="tech-stack">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <button class="btn btn-secondary case-study-btn mt-4" data-project="tourist">View Case Study <i class="fas fa-arrow-right ml-2"></i></button>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card reveal" data-category="ai web">
+                    <div class="project-header"></div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <div class="status-badge status-ongoing">Ongoing</div>
+                            <a href="#" class="github-link" aria-label="GitHub Repository"><i class="fab fa-github"></i></a>
+                        </div>
+                        <h3>AI-Powered Placement Portal</h3>
+                        <p>A scalable web platform for managing placements and internships with planned AI-based job matching system. Focus on automation and intelligent recommendations.</p>
+                        <div class="tech-stack">
+                            <span>React.js</span>
+                            <span>TypeScript</span>
+                            <span>Tailwind</span>
+                            <span>Python</span>
+                        </div>
+                        <button class="btn btn-secondary case-study-btn mt-4" data-project="portal">View Case Study <i class="fas fa-arrow-right ml-2"></i></button>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card reveal" data-category="systems">
+                    <div class="project-header"></div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <div class="status-badge status-ongoing">Ongoing</div>
+                            <a href="#" class="github-link" aria-label="GitHub Repository"><i class="fab fa-github"></i></a>
+                        </div>
+                        <h3>Static Analysis Compiler</h3>
+                        <p>A lightweight compiler tailored for competitive programming. It performs parsing, AST generation, and static checks to detect inefficiencies, redundant computations, and potential runtime issues before execution.</p>
+                        <div class="tech-stack">
+                            <span>C++</span>
+                            <span>Python</span>
+                            <span>AST</span>
+                            <span>Parsing</span>
+                        </div>
+                        <button class="btn btn-secondary case-study-btn mt-4" data-project="compiler">View Case Study <i class="fas fa-arrow-right ml-2"></i></button>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card reveal" data-category="systems">
+                    <div class="project-header"></div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <div class="status-badge status-completed">Completed</div>
+                            <a href="#" class="github-link" aria-label="GitHub Repository"><i class="fab fa-github"></i></a>
+                        </div>
+                        <h3>Guard OS</h3>
+                        <p>A lightweight OS-level project focused on deadlock-free process scheduling and secure sandboxed execution environments, ensuring processes run safely with restricted resource access.</p>
+                        <div class="tech-stack">
+                            <span>OS Concepts</span>
+                            <span>Scheduling</span>
+                            <span>Concurrency</span>
+                            <span>Sandboxing</span>
+                        </div>
+                        <button class="btn btn-secondary case-study-btn mt-4" data-project="guard">View Case Study <i class="fas fa-arrow-right ml-2"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Certifications -->
+    <section class="exp-cert section-bg-alt" id="experience">
+        <div class="container">
+            <div class="dual-grid">
+                <!-- Experience -->
+                <div class="experience-col">
+                    <h2 class="section-title left-align">Experience</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h3>Hackathon Participant</h3>
+                                <p class="timeline-date">Recent Experience</p>
+                                <p>Participated in a hackathon focused on real-world problem solving and rapid prototyping. Although no award was achieved, it provided strong experience in teamwork, ideation, and working under time constraints.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="certifications-col">
+                    <h2 class="section-title left-align">📎 Certifications</h2>
+                    <div class="cert-cards">
+                        <!-- AWS Skill Builder -->
+                        <div class="cert-card cert-card-expanded">
+                            <i class="fab fa-aws cert-icon aws"></i>
+                            <div>
+                                <h4>AWS Skill Builder</h4>
+                                <ul class="cert-list">
+                                    <li><span>Introduction to Amazon S3</span></li>
+                                    <li><span>AWS IAM Basics</span></li>
+                                    <li><span>Amazon VPC Fundamentals</span></li>
+                                    <li><span>Amazon CloudFront</span></li>
+                                    <li><span>Machine Learning Solutions</span></li>
+                                    <li><span>Generative AI Solutions</span></li>
+                                    <li><span>Prompt Engineering Essentials</span></li>
+                                </ul>
+                                <a href="https://drive.google.com/drive/folders/1vJRPHBaXM3Ang2T4AN80ALEr8KTdIzwT?usp=sharing" class="cert-drive-link aws-drive-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-external-link-alt"></i> View AWS Certificates (Google Drive Folder)
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Coursera -->
+                        <div class="cert-card cert-card-expanded">
+                            <i class="fas fa-brain cert-icon coursera"></i>
+                            <div>
+                                <h4>Coursera</h4>
+                                <ul class="cert-list">
+                                    <li>
+                                        <span>Programming for Everyday (Getting Started with Python)</span>
+                                        <a href="https://coursera.org/share/d2a909baa8441c04aa45e753290cffd0" class="cert-inline-link" target="_blank" rel="noopener noreferrer">View Certificate</a>
+                                    </li>
+                                    <li>
+                                        <span>Neural Networks and Deep Learning</span>
+                                        <a href="https://coursera.org/share/8030acbdc3eb41eea2ed49f5fa599925" class="cert-inline-link" target="_blank" rel="noopener noreferrer">View Certificate</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Udemy -->
+                        <div class="cert-card cert-card-expanded">
+                            <i class="fas fa-code cert-icon udemy"></i>
+                            <div>
+                                <h4>Udemy</h4>
+                                <ul class="cert-list">
+                                    <li>
+                                        <span>Python for Mastering Machine Learning and Data Science</span>
+                                        <a href="https://drive.google.com/file/d/1x13Pq9WBxK_93wJepBFVCpiX8RvLRThD/view?usp=sharing" class="cert-inline-link" target="_blank" rel="noopener noreferrer">View Certificate</a>
+                                    </li>
+                                    <li>
+                                        <span>Complete Prompt Engineering for AI Bootcamp</span>
+                                        <a href="https://drive.google.com/file/d/1aau5mE1ZLna6Bfhf4QoO-a0IBaLOaP4r/view?usp=sharing" class="cert-inline-link" target="_blank" rel="noopener noreferrer">View Certificate</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Infosys -->
+                        <div class="cert-card cert-card-expanded">
+                            <i class="fas fa-laptop-code cert-icon" style="color: #007CC3; background: rgba(0, 124, 195, 0.1);"></i>
+                            <div>
+                                <h4>Infosys Springboard</h4>
+                                <ul class="cert-list">
+                                    <li>
+                                        <span>Introduction to Data Science</span>
+                                        <a href="https://drive.google.com/file/d/1sR6kSmIL9303lAmKI0H00Xm7_N0VTNif/view?usp=sharing" class="cert-inline-link" target="_blank" rel="noopener noreferrer">View Certificate</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">What I Do</h2>
+            <p class="section-subtitle">"Open to internships, collaborations, and real-world AI/ML projects."</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-robot"></i></div>
+                    <h3>AI/ML Model Development</h3>
+                    <p>Supporting the creation, training, and evaluation of machine learning models for predictive analytics.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-chart-pie"></i></div>
+                    <h3>Data Analysis & Insights</h3>
+                    <p>Extracting meaningful patterns from raw data to support data-driven decision making.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Web UI Development</h3>
+                    <p>Building clean, responsive, and interactive frontend applications tailored to modern standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-bg-alt" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-cta">"Open to internship opportunities and AI/ML collaborations."</p>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:chhamalwanbani@gmail.com">chhamalwanbani@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fab fa-linkedin-in"></i></div>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <p><a href="https://linkedin.com/in/banichhamalwan" target="_blank" rel="noopener noreferrer">linkedin.com/in/banichhamalwan</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fab fa-github"></i></div>
+                        <div>
+                            <h4>GitHub</h4>
+                            <p><a href="https://github.com/banichhamalwan" target="_blank" rel="noopener noreferrer">github.com/banichhamalwan</a></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required placeholder="Let's build something together..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study Modal -->
+    <div class="modal-overlay" id="case-study-modal">
+        <div class="modal-container">
+            <button class="modal-close" aria-label="Close modal"><i class="fas fa-times"></i></button>
+            <div class="modal-content" id="modal-content">
+                <!-- Dynamic Content goes here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2026 Bani Chhamalwan. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
