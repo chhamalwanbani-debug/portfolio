@@ -285,42 +285,48 @@ document.addEventListener('DOMContentLoaded', () => {
     const caseStudyBtns = document.querySelectorAll('.case-study-btn');
 
     const caseStudies = {
-        'tourist': `
-            <h3>Smart Tourist Management System</h3>
+        'spam-classifier': `
+            <h3>SMS Spam Classifier</h3>
             <div class="tech-stack mb-4">
-                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                <span>Python</span><span>Scikit-learn</span><span>NLP</span><span>Streamlit</span>
             </div>
-            <p>This project focused on creating an intuitive, responsive frontend interface for a travel booking platform. The goal was to minimize user friction during the destination selection and date management process.</p>
+            <p>A machine learning application that automatically classifies SMS messages as spam or legitimate (ham) using Natural Language Processing techniques, deployed as an interactive web app via Streamlit.</p>
             
             <div class="case-study-section">
                 <h4><i class="fas fa-bullseye mr-2" style="color: var(--accent);"></i> The Problem</h4>
-                <p>Travel booking interfaces are often cluttered and overwhelming, leading to high bounce rates during the destination and date selection phases on mobile devices.</p>
+                <p>SMS spam remains a widespread issue, with users receiving unsolicited promotional and fraudulent messages. Manual filtering is impractical at scale, necessitating an automated classification system.</p>
             </div>
             
             <div class="case-study-section">
-                <h4><i class="fas fa-layer-group mr-2" style="color: var(--accent);"></i> The Approach</h4>
-                <p>Implemented a clean, glassmorphic UI using vanilla HTML/CSS and JavaScript. Avoided heavy external libraries to ensure lightning-fast load times.</p>
+                <h4><i class="fas fa-database mr-2" style="color: var(--accent);"></i> The Dataset</h4>
+                <p>Trained on the UCI SMS Spam Collection dataset containing 5,574 labeled SMS messages. Applied text preprocessing including tokenization, stopword removal, stemming, and TF-IDF vectorization for feature extraction.</p>
             </div>
 
             <div class="case-study-section">
-                <h4><i class="fas fa-mobile-alt mr-2" style="color: var(--accent);"></i> Core Features</h4>
-                <p>Built custom vanilla JavaScript logic to handle state management for complex multi-step booking forms, utilizing CSS grid/flexbox for a fully responsive, adaptive layout.</p>
+                <h4><i class="fas fa-network-wired mr-2" style="color: var(--accent);"></i> Model Architecture</h4>
+                <p>Built an NLP pipeline using <strong>TF-IDF Vectorizer</strong> for text feature extraction, followed by a <strong>Multinomial Naive Bayes</strong> classifier. Evaluated against Logistic Regression and SVM to select the best-performing model.</p>
             </div>
 
             <div class="case-study-section">
                 <h4><i class="fas fa-chart-bar mr-2" style="color: var(--accent);"></i> Results & Performance</h4>
-                <p>The streamlined interface significantly improved user flow and frontend performance.</p>
+                <p>The model achieved strong classification performance with high precision, making it reliable for real-world spam filtering.</p>
                 <div class="metrics-container" style="margin-top: 1.5rem;">
                     <div class="metric-row" style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.75rem;">
-                        <span class="metric-label" style="width: 80px; font-weight: 500; color: var(--text-main);">Lighthouse</span>
+                        <span class="metric-label" style="width: 80px; font-weight: 500; color: var(--text-main);">Accuracy</span>
                         <div class="metric-bar-bg" style="flex: 1; height: 24px; background: var(--border); border-radius: 12px; overflow: hidden;">
-                            <div class="metric-bar-fill" style="width: 98%; height: 100%; background: var(--accent); color: #fff; font-size: 0.8rem; font-weight: bold; display: flex; align-items: center; justify-content: flex-end; padding-right: 0.75rem; border-radius: 12px;">98%</div>
+                            <div class="metric-bar-fill" style="width: 97%; height: 100%; background: var(--accent); color: #fff; font-size: 0.8rem; font-weight: bold; display: flex; align-items: center; justify-content: flex-end; padding-right: 0.75rem; border-radius: 12px;">97%</div>
                         </div>
                     </div>
                     <div class="metric-row" style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.75rem;">
-                        <span class="metric-label" style="width: 80px; font-weight: 500; color: var(--text-main);">Mobile UX</span>
+                        <span class="metric-label" style="width: 80px; font-weight: 500; color: var(--text-main);">Precision</span>
                         <div class="metric-bar-bg" style="flex: 1; height: 24px; background: var(--border); border-radius: 12px; overflow: hidden;">
-                            <div class="metric-bar-fill" style="width: 95%; height: 100%; background: #10B981; color: #fff; font-size: 0.8rem; font-weight: bold; display: flex; align-items: center; justify-content: flex-end; padding-right: 0.75rem; border-radius: 12px;">95%</div>
+                            <div class="metric-bar-fill" style="width: 100%; height: 100%; background: #10B981; color: #fff; font-size: 0.8rem; font-weight: bold; display: flex; align-items: center; justify-content: flex-end; padding-right: 0.75rem; border-radius: 12px;">100%</div>
+                        </div>
+                    </div>
+                    <div class="metric-row" style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.75rem;">
+                        <span class="metric-label" style="width: 80px; font-weight: 500; color: var(--text-main);">F1-Score</span>
+                        <div class="metric-bar-bg" style="flex: 1; height: 24px; background: var(--border); border-radius: 12px; overflow: hidden;">
+                            <div class="metric-bar-fill" style="width: 95%; height: 100%; background: #8B5CF6; color: #fff; font-size: 0.8rem; font-weight: bold; display: flex; align-items: center; justify-content: flex-end; padding-right: 0.75rem; border-radius: 12px;">95%</div>
                         </div>
                     </div>
                 </div>
@@ -370,108 +376,6 @@ document.addEventListener('DOMContentLoaded', () => {
                     </div>
                     <div class="metric-row" style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.75rem;">
                         <span class="metric-label" style="width: 80px; font-weight: 500; color: var(--text-main);">Recall</span>
-                        <div class="metric-bar-bg" style="flex: 1; height: 24px; background: var(--border); border-radius: 12px; overflow: hidden;">
-                            <div class="metric-bar-fill" style="width: 89%; height: 100%; background: #8B5CF6; color: #fff; font-size: 0.8rem; font-weight: bold; display: flex; align-items: center; justify-content: flex-end; padding-right: 0.75rem; border-radius: 12px;">89%</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div style="margin-top: 2rem;">
-                <a href="#" class="btn btn-secondary"><i class="fab fa-github mr-2" style="margin-right: 0.5rem;"></i> View Repository</a>
-            </div>
-        `,
-        'compiler': `
-            <h3>Static Analysis Compiler</h3>
-            <div class="tech-stack mb-4">
-                <span>C++</span><span>Python</span><span>AST</span>
-            </div>
-            <p>A specialized tool aimed at competitive programmers to catch subtle bugs and inefficiencies before runtime. It parses source code to generate an Abstract Syntax Tree (AST).</p>
-            
-            <div class="case-study-section">
-                <h4><i class="fas fa-bullseye mr-2" style="color: var(--accent);"></i> The Problem</h4>
-                <p>Competitive programming often results in subtle algorithmic inefficiencies (e.g., O(N^2) instead of O(N log N)) that are hard to spot visually until they cause a Time Limit Exceeded (TLE) error.</p>
-            </div>
-            
-            <div class="case-study-section">
-                <h4><i class="fas fa-code-branch mr-2" style="color: var(--accent);"></i> The Approach</h4>
-                <p>Built a lightweight compiler front-end capable of parsing C++ and Python code into an Abstract Syntax Tree (AST) to analyze code structure mathematically.</p>
-            </div>
-
-            <div class="case-study-section">
-                <h4><i class="fas fa-microchip mr-2" style="color: var(--accent);"></i> Core Mechanism</h4>
-                <p>Engineered custom static analysis rules that traverse the AST, evaluating variable scope, loop nesting depth, and redundant computations without executing the code.</p>
-            </div>
-
-            <div class="case-study-section">
-                <h4><i class="fas fa-chart-bar mr-2" style="color: var(--accent);"></i> Results & Performance</h4>
-                <p>Successfully reduced debugging time by detecting structural flaws instantly.</p>
-                <div class="metrics-container" style="margin-top: 1.5rem;">
-                    <div class="metric-row" style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.75rem;">
-                        <span class="metric-label" style="width: 80px; font-weight: 500; color: var(--text-main);">Accuracy</span>
-                        <div class="metric-bar-bg" style="flex: 1; height: 24px; background: var(--border); border-radius: 12px; overflow: hidden;">
-                            <div class="metric-bar-fill" style="width: 92%; height: 100%; background: var(--accent); color: #fff; font-size: 0.8rem; font-weight: bold; display: flex; align-items: center; justify-content: flex-end; padding-right: 0.75rem; border-radius: 12px;">92%</div>
-                        </div>
-                    </div>
-                    <div class="metric-row" style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.75rem;">
-                        <span class="metric-label" style="width: 80px; font-weight: 500; color: var(--text-main);">Efficiency</span>
-                        <div class="metric-bar-bg" style="flex: 1; height: 24px; background: var(--border); border-radius: 12px; overflow: hidden;">
-                            <div class="metric-bar-fill" style="width: 88%; height: 100%; background: #10B981; color: #fff; font-size: 0.8rem; font-weight: bold; display: flex; align-items: center; justify-content: flex-end; padding-right: 0.75rem; border-radius: 12px;">88%</div>
-                        </div>
-                    </div>
-                    <div class="metric-row" style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.75rem;">
-                        <span class="metric-label" style="width: 80px; font-weight: 500; color: var(--text-main);">Parsing</span>
-                        <div class="metric-bar-bg" style="flex: 1; height: 24px; background: var(--border); border-radius: 12px; overflow: hidden;">
-                            <div class="metric-bar-fill" style="width: 95%; height: 100%; background: #8B5CF6; color: #fff; font-size: 0.8rem; font-weight: bold; display: flex; align-items: center; justify-content: flex-end; padding-right: 0.75rem; border-radius: 12px;">95%</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div style="margin-top: 2rem;">
-                <a href="#" class="btn btn-secondary"><i class="fab fa-github mr-2" style="margin-right: 0.5rem;"></i> View Repository</a>
-            </div>
-        `,
-        'guard': `
-            <h3>Guard OS</h3>
-            <div class="tech-stack mb-4">
-                <span>OS Concepts</span><span>Scheduling</span><span>Sandboxing</span>
-            </div>
-            <p>A low-level exploration of operating system principles. The project simulates a secure execution environment where processes are strictly monitored and resource access is controlled.</p>
-            
-            <div class="case-study-section">
-                <h4><i class="fas fa-bullseye mr-2" style="color: var(--accent);"></i> The Problem</h4>
-                <p>Poor process scheduling and unchecked resource requests often lead to system deadlocks and memory corruption caused by greedy or malicious processes.</p>
-            </div>
-            
-            <div class="case-study-section">
-                <h4><i class="fas fa-shield-alt mr-2" style="color: var(--accent);"></i> The Approach</h4>
-                <p>Simulated a secure microkernel architecture implementing strict memory sandboxing to isolate process memory spaces effectively.</p>
-            </div>
-
-            <div class="case-study-section">
-                <h4><i class="fas fa-project-diagram mr-2" style="color: var(--accent);"></i> Core Mechanism</h4>
-                <p>Designed a custom scheduler utilizing priority queues and Bankers Algorithm (resource allocation graphs) to ensure deadlock-free execution under heavy concurrent load.</p>
-            </div>
-
-            <div class="case-study-section">
-                <h4><i class="fas fa-chart-bar mr-2" style="color: var(--accent);"></i> Results & Performance</h4>
-                <p>Achieved stable system execution with absolute prevention of process starvation and deadlocks.</p>
-                <div class="metrics-container" style="margin-top: 1.5rem;">
-                    <div class="metric-row" style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.75rem;">
-                        <span class="metric-label" style="width: 80px; font-weight: 500; color: var(--text-main);">Uptime</span>
-                        <div class="metric-bar-bg" style="flex: 1; height: 24px; background: var(--border); border-radius: 12px; overflow: hidden;">
-                            <div class="metric-bar-fill" style="width: 99%; height: 100%; background: var(--accent); color: #fff; font-size: 0.8rem; font-weight: bold; display: flex; align-items: center; justify-content: flex-end; padding-right: 0.75rem; border-radius: 12px;">99.9%</div>
-                        </div>
-                    </div>
-                    <div class="metric-row" style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.75rem;">
-                        <span class="metric-label" style="width: 80px; font-weight: 500; color: var(--text-main);">Isolation</span>
-                        <div class="metric-bar-bg" style="flex: 1; height: 24px; background: var(--border); border-radius: 12px; overflow: hidden;">
-                            <div class="metric-bar-fill" style="width: 100%; height: 100%; background: #10B981; color: #fff; font-size: 0.8rem; font-weight: bold; display: flex; align-items: center; justify-content: flex-end; padding-right: 0.75rem; border-radius: 12px;">100%</div>
-                        </div>
-                    </div>
-                    <div class="metric-row" style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.75rem;">
-                        <span class="metric-label" style="width: 80px; font-weight: 500; color: var(--text-main);">CPU Util</span>
                         <div class="metric-bar-bg" style="flex: 1; height: 24px; background: var(--border); border-radius: 12px; overflow: hidden;">
                             <div class="metric-bar-fill" style="width: 89%; height: 100%; background: #8B5CF6; color: #fff; font-size: 0.8rem; font-weight: bold; display: flex; align-items: center; justify-content: flex-end; padding-right: 0.75rem; border-radius: 12px;">89%</div>
                         </div>
